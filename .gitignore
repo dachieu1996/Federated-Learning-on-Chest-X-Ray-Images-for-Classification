@@ -1,0 +1,23 @@
+# ignore image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# ignore cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ignore compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ignore system files from MacOS and Windows
+*.DS_Store
+Thumbs.db
+**/__MACOSX/
